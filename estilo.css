@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Gwendolyn:wght@400;700&family=MonteCarlo&family=Petemoss&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bentham&family=Gwendolyn:wght@400;700&family=MonteCarlo&family=Petemoss&display=swap');
+
+*{
+    margin: 0px;
+}
+
+:root{
+--cor-fundo:#FBE3D6;
+--cor-texto: rgb(0, 0, 0) ;
+--cor-borda-botao:#db694c;
+--cor-hover-destaque:#f7c4b3;
+--cor-da-borda:#E89E80;
+}
+
+
+.main_index
+{
+    
+    display: flex; 
+    
+}
+
+body{
+    background-color:  var(--cor-fundo);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+p{ 
+
+    color:var(--cor-texto);
+    font-size:50px;
+    font-family: "Bentham", serif;
+    
+
+} 
+
+strong {
+    color:var(--cor-texto);
+}
+.nome{
+    width: 350px;
+    background-color: var(--cor-da-borda);
+    padding: 10px;
+    border: 2px solid var(--cor-texto);
+    color:var(--cor-texto);
+    font-family: "Gwendolyn", cursive;
+    font-size: 70px;   
+    }
+
+.texto_introducao{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+}
+
+.botoes{
+    display: flex;
+    justify-content: flex-start;
+    gap: 200px;
+
+}
+
+
+.bordafoto{
+    border: 10px solid var(--cor-da-borda);
+}
+
+.imagens{
+    width: 30%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.botao2{
+    display: flex;
+    align-items:center;
+    gap: 20px;
+    font-family: "Gwendolyn", cursive;
+    font-size: 32px;
+    text-decoration: none;
+    color:var(--cor-texto);
+}
+
+header{
+
+background-color: var(--cor-fundo);
+height: 50px;
+display: flex;
+align-items: center;
+
+
+}
+
+footer{
+
+background-color: var(--cor-da-borda);
+text-align: center;
+
+}
+
+.textofooter{
+    font-size: 30px;
+}
+
+.link_cabecalho{
+
+background-color:var(--cor-da-borda); /* fundo de cor*/
+border: 3px solid var(--cor-borda-botao); /* tamanho, tipo e cor da borda*/
+padding: 10px 20px; /* faz o botao ficar maior*/
+border-radius: 15px; /* arredonda as bordas/cantos*/
+text-decoration: none; /* retira o sublinhado do link*/
+color: var(--cor-texto);
+transition: 1s;
+}
+
+.link_cabecalho:hover{/*hover faz mudar quando passa o mouse em cima*/
+
+background-color: var(--cor-hover-destaque);
+transition: 1s; /* tempo de duração quando passa o mouse*/
+
+}
+
+.rodape2{
+position: sticky;
+bottom: 0px;
+ font-size: 30px;
+
+}
+
+
+.main_curriculo{
+    
+font-size: 30px;
+
+
+}
+.escritas{
+position: relative;
+line-height: 3.5rem;
+left:2%;
+width: 98%;
+
+}
+.curriculum{
+    font-size: 2rem;
+}
+
+
+.texto_curiosidades{
+
+font-size: 2rem;
+line-height:2rem;
+min-height: 90vh;
+
+}
+
+.titulo_curriculo{
+    color: var(--cor-texto);
+
+    font-size: 45px;
+}
+
+
+.body_sobre_mim{
+    color: var(--cor-texto);
+}
+
+.email{
+
+
+font-size: 20px;
+
+}
+
