@@ -5,7 +5,7 @@
     margin: 0px;
 }
 
-:root{
+:root{/*Declarar variavel*/
 --cor-fundo:#FBE3D6;
 --cor-texto: rgb(0, 0, 0) ;
 --cor-borda-botao:#db694c;
@@ -14,83 +14,91 @@
 }
 
 
-.main_index
+.main_index /*MAIN usei para organizar a pagina principal*/
 {
     
-    display: flex; 
+    display: flex; /* ficar "flexivel" */
     
 }
 
 body{
     background-color:  var(--cor-fundo);
     display: flex;
-    flex-direction: column;
-    gap: 30px;
+    flex-direction: column; /* arrumar em colunas de cima para baixo*/
+    gap: 30px; /* definir espacamentos dos itens*/
 }
 
 
 p{ 
 
     color:var(--cor-texto);
-    font-size:50px;
-    font-family: "Bentham", serif;
+    font-size:50px;/* tamanho da fonte*/
+    font-family: "Bentham", serif; /* fonte escolhida*/
     
 
 } 
 
-strong {
+strong { /* cor de todo o texto com strong*/
     color:var(--cor-texto);
 }
 .nome{
     width: 350px;
     background-color: var(--cor-da-borda);
-    padding: 10px;
+    padding: 10px;/* distancia entre elemento e borda*/
     border: 2px solid var(--cor-texto);
     color:var(--cor-texto);
-    font-family: "Gwendolyn", cursive;
-    font-size: 70px;   
+    font-family: "Gwendolyn", cursive;/* fonte escolhida*/
+    font-size: 70px;   /*tamanho da fonte*/
     }
 
 .texto_introducao{
     width: 70%;
-    display: flex;
-    flex-direction: column;
-    gap:50px;
+    display: flex;/* ficar "flexivel"*/
+    flex-direction: column; /* arrumar em colunas de cima para baixo*/
+    gap:50px; /* defini espacamentos dos meus itens*/
 }
 
 .botoes{
     display: flex;
-    justify-content: flex-start;
-    gap: 200px;
+    justify-content: flex-start; /* agrupei em direcao ao inicio da direcao de flexao*/
+    gap: 200px; 
 
 }
 
 
 .bordafoto{
-    border: 10px solid var(--cor-da-borda);
+    border: 10px solid var(--cor-da-borda); /* cor e tamanho da borda*/
 }
 
 .imagens{
-    width: 30%;
+    width: 30%; /* tamanho de ocupacao"tamanho"*/
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: wrap; /* para arrumar em uma unica "linha" ou "espaco"*/
     gap: 20px;
 }
 
 .botao2{
     display: flex;
-    align-items:center;
-    gap: 20px;
-    font-family: "Gwendolyn", cursive;
+    align-items:center; /* centralizar os itens*/
+    gap: 1px;
+    font-family: "Gwendolyn", cursive; /* fonte escolhida */
     font-size: 32px;
-    text-decoration: none;
+    text-decoration: none; /* usei para retirar o sublinhado de baixo das palavras*/
     color:var(--cor-texto);
+   
+}
+
+.arroba{
+align-self: flex-start;
+font-size: 72px;
+color:#E89E80
+
 }
 
 header{
 
 background-color: var(--cor-fundo);
-height: 50px;
+height: 50px; /* altura especifica*/
 display: flex;
 align-items: center;
 
@@ -116,7 +124,7 @@ padding: 10px 20px; /* faz o botao ficar maior*/
 border-radius: 15px; /* arredonda as bordas/cantos*/
 text-decoration: none; /* retira o sublinhado do link*/
 color: var(--cor-texto);
-transition: 1s;
+transition: 1s;                     
 }
 
 .link_cabecalho:hover{/*hover faz mudar quando passa o mouse em cima*/
@@ -127,7 +135,7 @@ transition: 1s; /* tempo de duração quando passa o mouse*/
 }
 
 .rodape2{
-position: sticky;
+position: sticky; /* para o rodape acompanhar a pagina rolando*/
 bottom: 0px;
  font-size: 30px;
 
@@ -141,10 +149,10 @@ font-size: 30px;
 
 }
 .escritas{
-position: relative;
-line-height: 3.5rem;
-left:2%;
-width: 98%;
+position: relative; 
+line-height: 3.5rem; /* altura*/
+left:2%; /* esquerda*/
+width: 98%; /* largura*/
 
 }
 .curriculum{
@@ -164,7 +172,7 @@ min-height: 90vh;
     color: var(--cor-texto);
 
     font-size: 45px;
-}
+}   
 
 
 .body_sobre_mim{
